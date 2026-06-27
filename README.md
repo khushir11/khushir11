@@ -53,6 +53,7 @@ EdTech learning platform inspired by modern LMS systems.
 - GitHub: https://github.com/khushir11
 - LinkedIn: www.linkedin.com/in/khushi-rai-2653192aa
 - Email: khushir112006@gmail.com
+- Portfolio: https://khushir11.github.io
 
 ---
 
