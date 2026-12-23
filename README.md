@@ -1,34 +1,7 @@
-<!--
-  KHUSHI RAI — GitHub Profile README
-  Theme: Midnight Purple / Neon Violet
--->
+# KHUSHI RAI
+**SOFTWARE ENGINEERING | FULL-STACK DEVELOPMENT | APPLIED AI**
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120B24,40:5424A8,100:A855F7&height=230&section=header&text=KHUSHI%20RAI&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20%7C%20APPLIED%20AI&descAlignY=58&descSize=14&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Building+ideas+into+working+products.;Exploring+Full-Stack+Development.;Turning+data+into+useful+insights.;Learning%2C+building%2C+and+improving." alt="Typing introduction" />
-
-<br/>
-
-<a href="https://khushir11.github.io/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/khushi-rai-2653192aa/">
-  <img src="https://img.shields.io/badge/LINKEDIN-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:rajkhushi9652@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-A855F7?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/khushir11">
-  <img src="https://img.shields.io/badge/GITHUB-4C1D95?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## ✦ &nbsp; ABOUT ME
+## ✦ ABOUT ME
 
 ```yaml
 name: Khushi Rai
@@ -41,159 +14,129 @@ interests:
   - Full-Stack Development
   - Backend Engineering
   - Applied Machine Learning
+  - AI-Powered Applications
   - Software Quality & Testing
 
 currently_exploring:
   - Building scalable web applications
   - Intelligent software solutions
-  - Better system design and API development
+  - System design and API development
+  - Cloud-based application development
 ```
 
-I'm a Computer Science student who enjoys turning ideas into functional software. I like working across the development process — from designing interfaces and building APIs to integrating databases and machine-learning capabilities.
+I'm a Computer Science student who enjoys turning ideas into functional software. I work across the development process — from designing user interfaces and building backend APIs to integrating databases and machine-learning capabilities.
 
-I believe good software should not only work, but also solve a meaningful problem.
+Through my projects, I've explored healthcare technology, customer intelligence, and predictive analytics. I believe good software should not only work but also solve meaningful real-world problems.
 
 ---
 
-## ✦ &nbsp; FEATURED PROJECTS
+## ✦ FEATURED PROJECTS
 
-<div align="center">
+### 01 — PhysioCare
+**AI-Powered Physiotherapy & Healthcare Platform**
 
-### 01 — Sleep360
-**AI-Powered Student Wellness & Sleep Monitoring**
-
-<a href="https://github.com/khushir11/Sleep360">
-  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-A student wellness platform connecting sleep patterns, attendance behaviour, and academic planning. It brings predictive insights and personalised recommendations into one dashboard.
+A full-stack healthcare platform connecting patients and physiotherapists through digital rehabilitation services, appointment management, and AI-powered assistance.
 
 **Highlights**
-- Sleep and attendance monitoring.
-- Attendance risk prediction.
+- Patient and physiotherapist portals.
+- Appointment booking and management.
+- Rehabilitation programs and exercise videos.
+- Patient records and clinical report generation.
+- Gemini AI-powered assistance.
+- Secure authentication and OTP verification.
+
+`React.js` `Vite` `Node.js` `Express.js` `Supabase` `PostgreSQL` `Gemini AI`
+
+[GitHub Repository](https://github.com/khushir11/PhysioCare-AI)
+
+### 02 — RecallIQ
+**AI-Powered Customer Re-Engagement Platform**
+
+A customer intelligence platform designed to identify churn risks, analyze customer behaviour, and support targeted re-engagement through personalized email workflows.
+
+**Highlights**
+- Machine-learning-based customer churn-risk prediction.
+- Customer segmentation and risk analysis.
+- Gmail API integration through OAuth 2.0.
+- Personalized email campaigns.
+- Backend and machine-learning service integration.
+- Customer analytics dashboard.
+
+`Node.js` `Express.js` `Python` `FastAPI` `Scikit-learn` `MongoDB` `Gmail API`
+
+[GitHub Repository](https://github.com/khushir11/RecallIQ)
+
+### 03 — Sleep360
+**AI-Powered Student Wellness & Sleep Monitoring**
+
+A student wellness platform connecting sleep patterns, attendance behaviour, and academic planning. It provides predictive insights, fatigue estimation, and personalized recommendations through an interactive dashboard.
+
+**Highlights**
+- Sleep monitoring and sleep-score analysis.
+- Attendance analytics and forecasting.
 - Machine-learning-based fatigue estimation.
-- Personalised recommendations and weekly reporting.
+- Personalized wellness recommendations.
+- AI-powered assistant.
+- Interactive dashboards and weekly PDF reports.
 
 `Python` `Flask` `PostgreSQL` `Pandas` `NumPy` `Scikit-learn` `JavaScript`
 
----
-
-<div align="center">
-
-### 02 — StudyNotion
-**Full-Stack MERN EdTech Platform**
-
-<a href="https://studynotion-frontend.vercel.app/">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-A855F7?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<a href="https://github.com/khushir11">
-  <img src="https://img.shields.io/badge/GITHUB_REPOSITORIES-6D28D9?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-A full-stack e-learning platform designed for instructors and students, with course creation, authentication, video-based learning, and progress tracking.
-
-**Highlights**
-- Course creation and management.
-- Student and instructor workflows.
-- Authentication and REST API integration.
-- Learning progress tracking.
-
-`MongoDB` `Express.js` `React.js` `Node.js` `JavaScript`
+[GitHub Repository](https://github.com/khushir11/Sleep360)
 
 ---
 
-<div align="center">
-
-### 03 — RecallIQ
-**AI-Powered Customer Re-Engagement Platform**
-
-<a href="https://github.com/khushir11/RecallIQ---Customer-Re-Engagement-Agent">
-  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-A customer intelligence platform designed to identify churn risk and support targeted customer re-engagement through personalised email workflows.
-
-**Highlights**
-- Customer churn-risk prediction.
-- Customer segmentation.
-- Gmail API integration for email campaigns.
-- Backend and machine-learning service integration.
-
-`Node.js` `Express.js` `Python` `Machine Learning` `Gmail API`
-
----
-
-## ✦ &nbsp; EXPERIENCE
+## ✦ EXPERIENCE
 
 ### Software Development Intern
-**FranConnect India** · December 2025 – January 2026
+**FranConnect India Software Pvt. Ltd. | December 2025 – January 2026**
 
-- Gained practical exposure to SaaS application workflows.
-- Evaluated application functionality and explored manual software testing practices.
+- Gained practical exposure to a cloud-based SaaS platform for franchise and multi-location business management.
+- Analyzed application workflows, features, and user interactions.
+- Explored manual software testing practices and application functionality.
 - Developed an understanding of product workflows and software quality.
 
 ---
 
-## ✦ &nbsp; TECH STACK
-
-<div align="center">
+## ✦ TECH STACK
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,java,js,sql&theme=dark" />
+Python · JavaScript · Java · SQL
 
 **FRONTEND & BACKEND**
 
-<img src="https://skillicons.dev/icons?i=react,html,css,nodejs,express,flask&theme=dark" />
+React.js · HTML · CSS · Node.js · Express.js · Flask · FastAPI · REST APIs
 
-**DATABASES & TOOLS**
+**DATABASES**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,vscode,aws&theme=dark" />
+PostgreSQL · MySQL · MongoDB · Supabase
 
-</div>
+**TOOLS & TECHNOLOGIES**
 
----
-
-## ✦ &nbsp; GITHUB ANALYTICS
-
-<div align="center">
-
-<a href="https://github.com/khushir11">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=khushir11&show_icons=true&hide_border=true&bg_color=120B24&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=A855F7" />
-</a>
-<a href="https://github.com/khushir11">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushir11&layout=compact&hide_border=true&bg_color=120B24&title_color=C084FC&text_color=E9D5FF" />
-</a>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=khushir11&hide_border=true&background=120B24&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA" />
-
-</div>
+Git · GitHub · AWS · Vite · Gmail API · Google OAuth · Machine Learning
 
 ---
 
-## ✦ &nbsp; LET'S CONNECT
+## ✦ GITHUB ANALYTICS
 
-<div align="center">
+Explore my repositories, recent development work, and contribution activity.
 
-**Have an interesting idea, opportunity, or project? Let's connect.**
+[GitHub Profile](https://github.com/khushir11)
 
-<a href="mailto:rajkhushi9652@gmail.com">
-  <img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+---
 
-<br/><br/>
+## ✦ LET'S CONNECT
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120B24,50:5424A8,100:A855F7&height=110&section=footer" width="100%" />
+Have an interesting idea, opportunity, or project? I'd love to connect and collaborate.
 
-<sub>Designed with curiosity, built with code. · Khushi Rai © 2026</sub>
+**GitHub:** https://github.com/khushir11
 
-</div>
+**LinkedIn:** Your existing LinkedIn profile link
+
+**Email:** Your existing email link
+
+---
+
+*Designed with curiosity, built with code.*
+
+**Khushi Rai © 2026**
